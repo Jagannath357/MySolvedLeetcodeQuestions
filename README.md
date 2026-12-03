@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0594-longest-harmonious-subsequence) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
@@ -11,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0001-two-sum) |
 | [0202-happy-number](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0202-happy-number) |
 | [0290-word-pattern](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0290-word-pattern) |
 | [0594-longest-harmonious-subsequence](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0594-longest-harmonious-subsequence) |
