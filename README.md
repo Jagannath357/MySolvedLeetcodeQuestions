@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0001-two-sum) |
 | [0202-happy-number](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0202-happy-number) |
 | [0290-word-pattern](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0290-word-pattern) |
+| [0409-longest-palindrome](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0409-longest-palindrome) |
 | [0594-longest-harmonious-subsequence](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0594-longest-harmonious-subsequence) |
 | [1763-longest-nice-substring](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/1763-longest-nice-substring) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0290-word-pattern](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0290-word-pattern) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0409-longest-palindrome](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0409-longest-palindrome) |
 | [1763-longest-nice-substring](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/1763-longest-nice-substring) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/2269-find-the-k-beauty-of-a-number) |
@@ -117,4 +119,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0234-palindrome-linked-list) |
+## Greedy
+|  |
+| ------- |
+| [0409-longest-palindrome](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0409-longest-palindrome) |
 <!---LeetCode Topics End-->
