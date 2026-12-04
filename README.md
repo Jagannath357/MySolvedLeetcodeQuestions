@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0290-word-pattern](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0290-word-pattern) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0402-remove-k-digits](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0409-longest-palindrome) |
 | [1763-longest-nice-substring](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/1763-longest-nice-substring) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0234-palindrome-linked-list) |
+| [0402-remove-k-digits](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0402-remove-k-digits) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -122,5 +124,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0409-longest-palindrome) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/Jagannath357/MySolvedLeetcodeQuestions/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
